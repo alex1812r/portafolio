@@ -1,0 +1,215 @@
+/* Tema Resident Evil 2 Remake */
+:root {
+  /* Colores base del juego */
+  --bg-primary: #0b0b0f;        /* Fondo principal - negro profundo */
+  --bg-secondary: #0a2c54;      /* Cabeceras, botones primarios - azul oscuro */
+  --bg-card: #2e3038;           /* Paneles, tarjetas - gris medio */
+  --bg-hover: #3a3d47;          /* Hover sobre tarjetas */
+  
+  /* Colores de texto */
+  --text-primary: #e9eef6;      /* Texto principal - blanco humo */
+  --text-secondary: #8a8f98;    /* Texto secundario, bordes - gris claro */
+  --text-muted: #6b7280;        /* Texto muy sutil */
+  
+  /* Colores de estado */
+  --accent-primary: #2b6cb0;    /* Enlaces, acciones secundarias - azul cielo */
+  --accent-secondary: #4c8bd6;  /* Azul claro para hover */
+  --success: #2e9b6b;           /* Éxito, recursos, confirmar - verde esmeralda */
+  --warning: #d4a000;           /* Advertencias, comandos - amarillo mostaza */
+  --danger: #c62828;            /* Alertas, daño, errores - rojo encendido */
+  --important: #f59e0b;         /* Importante, notificaciones - naranja suave */
+  
+  /* Bordes y separadores */
+  --border-primary: #8a8f98;    /* Bordes principales */
+  --border-secondary: #4a5568;  /* Bordes secundarios */
+  --border-accent: #2b6cb0;     /* Bordes de acento */
+  
+  /* Sombras y efectos */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.7);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.8);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.9);
+  
+  /* Transiciones */
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+}
+
+[data-theme="light"] {
+  /* Tema claro - versión más suave pero manteniendo la esencia */
+  --bg-primary: #f8fafc;        /* Fondo principal - gris muy claro */
+  --bg-secondary: #e2e8f0;      /* Cabeceras, botones primarios */
+  --bg-card: #ffffff;            /* Paneles, tarjetas - blanco */
+  --bg-hover: #f1f5f9;          /* Hover sobre tarjetas */
+  
+  /* Colores de texto */
+  --text-primary: #1e293b;      /* Texto principal - gris muy oscuro */
+  --text-secondary: #475569;    /* Texto secundario */
+  --text-muted: #64748b;        /* Texto muy sutil */
+  
+  /* Colores de estado */
+  --accent-primary: #2563eb;    /* Enlaces, acciones secundarias */
+  --accent-secondary: #3b82f6;  /* Azul para hover */
+  --success: #059669;            /* Éxito, recursos, confirmar */
+  --warning: #d97706;            /* Advertencias, comandos */
+  --danger: #dc2626;             /* Alertas, daño, errores */
+  --important: #ea580c;          /* Importante, notificaciones */
+  
+  /* Bordes y separadores */
+  --border-primary: #cbd5e1;    /* Bordes principales */
+  --border-secondary: #e2e8f0;  /* Bordes secundarios */
+  --border-accent: #3b82f6;     /* Bordes de acento */
+  
+  /* Sombras y efectos */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Clases de utilidad para usar en componentes */
+.bg-primary { background-color: var(--bg-primary); }
+.bg-secondary { background-color: var(--bg-secondary); }
+.bg-card { background-color: var(--bg-card); }
+.bg-hover { background-color: var(--bg-hover); }
+
+/* Clases de acento */
+.bg-accent-primary { background-color: var(--accent-primary); }
+.bg-accent-secondary { background-color: var(--accent-secondary); }
+.bg-success { background-color: var(--success); }
+.bg-warning { background-color: var(--warning); }
+.bg-danger { background-color: var(--danger); }
+.bg-important { background-color: var(--important); }
+
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.text-muted { color: var(--text-muted); }
+
+.text-accent-primary { color: var(--accent-primary); }
+.text-accent-secondary { color: var(--accent-secondary); }
+.text-success { color: var(--success); }
+.text-warning { color: var(--warning); }
+.text-danger { color: var(--danger); }
+.text-important { color: var(--important); }
+
+.border-primary { border-color: var(--border-primary); }
+.border-secondary { border-color: var(--border-secondary); }
+.border-accent { border-color: var(--border-accent); }
+
+.shadow-sm { box-shadow: var(--shadow-sm); }
+.shadow-md { box-shadow: var(--shadow-md); }
+.shadow-lg { box-shadow: var(--shadow-lg); }
+.shadow-xl { box-shadow: var(--shadow-xl); }
+
+.transition-fast { transition: all var(--transition-fast); }
+.transition-normal { transition: all var(--transition-normal); }
+.transition-slow { transition: all var(--transition-slow); }
+
+/* Clases adicionales para botones y componentes */
+.btn-primary {
+  background-color: var(--accent-primary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-accent);
+  transition: all var(--transition-normal);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-secondary);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-primary);
+  transition: all var(--transition-normal);
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  transition: all var(--transition-normal);
+}
+
+.card:hover {
+  background-color: var(--bg-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Efectos de glow */
+.glow-accent {
+  box-shadow: 0 0 20px var(--accent-primary);
+}
+
+.hover\:glow-accent:hover {
+  box-shadow: 0 0 20px var(--accent-primary);
+}
+
+/* Efectos especiales RE2 Remake */
+.glow-accent {
+  box-shadow: 0 0 20px rgba(43, 108, 176, 0.3);
+}
+
+.glow-success {
+  box-shadow: 0 0 20px rgba(46, 155, 107, 0.3);
+}
+
+.glow-warning {
+  box-shadow: 0 0 20px rgba(212, 160, 0, 0.3);
+}
+
+.glow-danger {
+  box-shadow: 0 0 20px rgba(198, 40, 40, 0.3);
+}
+
+/* Efectos de hover para botones */
+.btn-primary {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-primary);
+  transition: all var(--transition-normal);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-primary);
+  transition: all var(--transition-normal);
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-card);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+/* Efectos para tarjetas */
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 8px;
+  transition: all var(--transition-normal);
+}
+
+.card:hover {
+  background-color: var(--bg-hover);
+  border-color: var(--border-accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
